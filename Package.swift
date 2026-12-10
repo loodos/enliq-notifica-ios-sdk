@@ -1,6 +1,6 @@
 // swift-tools-version: 5.9
 //
-// EIQNotifica iOS SDK — v3.5.2
+// EIQNotifica iOS SDK — v3.5.3
 // Bu dosya otomatik üretilir; elle düzenlemeyin.
 
 import PackageDescription
@@ -18,18 +18,18 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "EIQNotifica",
-            url: "https://github.com/loodos/enliq-notifica-ios-sdk/releases/download/v3.5.2/EIQNotifica.xcframework.zip",
-            checksum: "3613f32741d94da00e338cfacbb75fea9d6c1ab5fcaaea274d9356c44d89ceae"
+            url: "https://github.com/loodos/enliq-notifica-ios-sdk/releases/download/v3.5.3/EIQNotifica.xcframework.zip",
+            checksum: "362fbc5202611e0ab8993204b20d4c45f5a98d15af4eac0479371678b0d3d7bf"
         ),
         .binaryTarget(
             name: "EIQNotificaNotificationService",
-            url: "https://github.com/loodos/enliq-notifica-ios-sdk/releases/download/v3.5.2/EIQNotificaNotificationService.xcframework.zip",
-            checksum: "42fa974d378a34e83c1272c1860a1b56729477a0ab13585726f4d9d8da9023d2"
+            url: "https://github.com/loodos/enliq-notifica-ios-sdk/releases/download/v3.5.3/EIQNotificaNotificationService.xcframework.zip",
+            checksum: "8259142a7d649182a2d147ff47003db28f7d75c0d9bb35449899427076e10514"
         ),
         .binaryTarget(
             name: "EIQNotificaNotificationContent",
-            url: "https://github.com/loodos/enliq-notifica-ios-sdk/releases/download/v3.5.2/EIQNotificaNotificationContent.xcframework.zip",
-            checksum: "b82dbcac4e668d0f57b71f5faa8045722957f61ab8bd57dbf84e1dc4ae212b2e"
+            url: "https://github.com/loodos/enliq-notifica-ios-sdk/releases/download/v3.5.3/EIQNotificaNotificationContent.xcframework.zip",
+            checksum: "d6a3f4e26958a16124ac5fd8c0365255ac4d39bc2ba6175e6c9eea6bd2de947d"
         ),
     ]
 )
